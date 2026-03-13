@@ -1,0 +1,21 @@
+2026-03-13 14:29:39 | INFO | Initializing Binance Futures Testnet client
+2026-03-13 14:29:43 | INFO | Initializing Binance Futures Testnet client
+2026-03-13 14:29:46 | INFO | Initializing Binance Futures Testnet client
+2026-03-13 14:33:16 | INFO | Initializing Binance Futures Testnet client
+2026-03-13 14:33:17 | INFO | Connected to Binance Futures Testnet | server_time={'serverTime': 1773392597935}
+2026-03-13 14:39:43 | INFO | Executing order | symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=None
+2026-03-13 14:39:43 | INFO | Initializing Binance Futures Testnet client
+2026-03-13 14:39:45 | INFO | Connected to Binance Futures Testnet | server_time={'serverTime': 1773392986006}
+2026-03-13 14:39:45 | INFO | Submitting MARKET order | symbol=BTCUSDT side=BUY quantity=0.001
+2026-03-13 14:54:58 | INFO | Executing order | symbol=BTCUSDT side=BUY type=MARKET qty=0.001 price=None
+2026-03-13 14:54:58 | INFO | Initializing Binance Futures Testnet client
+2026-03-13 14:55:00 | INFO | Connected to Binance Futures Testnet | server_time={'serverTime': 1773393901225}
+2026-03-13 14:55:00 | INFO | Submitting MARKET order | symbol=BTCUSDT side=BUY quantity=0.001
+2026-03-13 14:55:00 | INFO | Simulating order execution
+2026-03-13 14:55:01 | INFO | Simulated order response: {'orderId': 31999825, 'status': 'FILLED', 'symbol': 'BTCUSDT', 'side': 'BUY', 'type': 'MARKET', 'executedQty': 0.001, 'avgPrice': 70999.34, 'transactTime': 1773393901509}
+2026-03-13 14:55:44 | INFO | Executing order | symbol=BTCUSDT side=SELL type=LIMIT qty=0.001 price=70000.0
+2026-03-13 14:55:44 | INFO | Initializing Binance Futures Testnet client
+2026-03-13 14:55:45 | INFO | Connected to Binance Futures Testnet | server_time={'serverTime': 1773393946463}
+2026-03-13 14:55:45 | INFO | Submitting LIMIT order | symbol=BTCUSDT side=SELL quantity=0.001 price=70000.0
+2026-03-13 14:55:45 | INFO | Simulating order execution
+2026-03-13 14:55:46 | INFO | Simulated order response: {'orderId': 26803628, 'status': 'NEW', 'symbol': 'BTCUSDT', 'side': 'SELL', 'type': 'LIMIT', 'executedQty': 0, 'avgPrice': 70000.0, 'transactTime': 1773393946973}
